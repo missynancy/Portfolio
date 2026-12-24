@@ -1576,7 +1576,15 @@ blockquote footer {
   line-height: 1.72;
   color: var(--brown-muted);
   max-width: 540px;
+  margin: 0 0 0.75rem;
+}
+
+.ed-hero-supporting {
+  max-width: 540px;
   margin: 0 0 2.2rem;
+  color: var(--brown-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
 }
 
 .ed-cta-row {
@@ -1669,8 +1677,15 @@ blockquote footer {
   letter-spacing: 0.04em;
   text-transform: uppercase;
   font-weight: 600;
-  margin: 0 0 1.2rem;
+  margin: 0 0 0.75rem;
   color: var(--brown-dark);
+}
+
+.ed-service-description {
+  margin: 0 0 1rem;
+  color: var(--brown-muted);
+  font-size: 0.93rem;
+  line-height: 1.6;
 }
 
 .ed-service-list {
@@ -2013,7 +2028,7 @@ blockquote footer {
   margin-bottom: 0.45rem;
 }
 
-/* Section 6: Skills (Warm Ivory, 8 categories, no progress bars) */
+/* Section 6: Skills (Warm Ivory, four categories, no progress bars) */
 .ed-skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
