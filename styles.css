@@ -1943,6 +1943,17 @@ blockquote footer {
   border-top: 1px solid var(--taupe);
 }
 
+.ed-writing-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  padding: clamp(0.5rem, 2vw, 0.85rem);
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--cream);
+}
+
 .ed-writing-item h4 {
   font-family: var(--font-serif);
   font-size: 1.1rem;
